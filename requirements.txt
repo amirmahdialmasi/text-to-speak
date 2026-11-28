@@ -3,3 +3,4 @@ customtkinter
 edge-tts
 pygame-ce
 mutagen
+pymupdf
